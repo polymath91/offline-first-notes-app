@@ -1,0 +1,17 @@
+.env
+.env.*
+*.db
+*.sqlite*
+*.pem
+*.key
+*.log
+private/
+credentials/
+secrets/
+data/
+sessions/
+node_modules/
+.venv/
+build/
+dist/
+/lib/features/locks/lock_setup.dart

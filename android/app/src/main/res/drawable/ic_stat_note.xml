@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Original bell mark used for reminder notifications. Solid white so
+         Android can tint it as a status-bar icon. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2.5c0.9,0 1.6,0.7 1.6,1.6v0.6c2.6,0.7 4.4,3 4.4,5.8v3.8l1.8,1.8v1.1H4.2v-1.1L6,15.3v-3.8c0,-2.8 1.8,-5.1 4.4,-5.8V4.1c0,-0.9 0.7,-1.6 1.6,-1.6z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9.8,19.5h4.4v0.8c0,1.2 -1,2.2 -2.2,2.2s-2.2,-1 -2.2,-2.2z" />
+</vector>
